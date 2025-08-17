@@ -1,0 +1,9 @@
+# Node
+**/node_modules/
+
+# Ambiente
+**/*.env
+
+# Logs
+*.log
+logs/
